@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>New Sampurn India Kanyadan Yojna</title>
+  <meta name="description" content="New Sampurn India Kanyadan Yojna — 1 से 14 वर्ष की बालिकाओं के लिए. 18+ होने पर ₹20,000–₹25,000 का लाभ (नियम व शर्तें लागू)."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --brand:#0b5bd3;      /* Primary (PM-style blue) */
+      --brand-dark:#083f95; /* Darker shade */
+      --accent:#f59e0b;     /* Accent amber */
+      --bg:#f6f8fb;         /* Light background */
+      --card:#ffffff;       /* Card */
+      --text:#0f172a;       /* Slate-900 */
+      --muted:#475569;      /* Slate-600 */
+      --ok:#16a34a;         /* Green */
+      --warn:#b45309;       /* Brown/amber */
+      --shadow: 0 10px 30px rgba(2, 6, 23, .08);
+      --radius: 18px;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;font-family:'Inter',system-ui,-apple-system,Segoe UI,Roboto,Arial,"Noto Sans",sans-serif;background:var(--bg);color:var(--text)}
+    a{color:var(--brand);text-decoration:none}
+    a:hover{text-decoration:underline}
+
+    /* Top Info Bar */
+    .topbar{background:var(--brand-dark);color:#fff;font-size:14px}
+    .container{max-width:1100px;margin:0 auto;padding:0 16px}
+    .topbar .container{display:flex;align-items:center;justify-content:space-between;padding:8px 16px}
+    .topbar b{font-weight:700}
+
+    /* Header */
+    header{background:linear-gradient(180deg, #0b5bd3 0%, #0b5bd3 55%, transparent 55%)}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:18px 0;color:#fff}
+    .brand{display:flex;align-items:center;gap:12px}
+    .brand-logo{width:44px;height:44px;border-radius:12px;background:#fff;display:grid;place-items:center;color:var(--brand);font-weight:800;box-shadow:var(--shadow)}
+    .brand h1{font-size:20px;margin:0;line-height:1.2}
+    .nav a{color:#eaf2ff;font-weight:500;margin-left:18px}
+    .nav a.btn{background:#fff;color:var(--brand);padding:10px 14px;border-radius:12px;box-shadow:var(--shadow)}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:center;padding:12px 0 40px}
+    .card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow)}
+    .hero .left{padding:26px}
+    .eyebrow{display:inline-flex;align-items:center;gap:8px;background:#eaf2ff;color:#0a3f99;padding:6px 10px;border-radius:999px;font-size:12px;font-weight:700;letter-spacing:.25px}
+    .hero h2{font-size:34px;margin:14px 0 10px}
+    .hero p{color:var(--muted);font-size:16px;margin:0 0 16px}
+    .highlight{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:18px}
+    .pill{background:#f8fafc;border:1px solid #e5e7eb;border-radius:12px;padding:12px;text-align:center}
+    .pill b{display:block;font-size:18px}
+    .cta{display:flex;gap:12px;margin-top:18px;flex-wrap:wrap}
+    .btn-primary{background:var(--accent);color:#1f2937;font-weight:800;border:none;padding:12px 16px;border-radius:12px;box-shadow:var(--shadow);cursor:pointer}
+    .btn-ghost{background:#fff;color:var(--brand);border:1px solid #c7dbff;padding:12px 16px;border-radius:12px;cursor:pointer}
+    .hero .right{padding:0 0 0 6px}
+    .stat{padding:18px}
+    .stat h3{margin:0 0 14px;font-size:16px;color:#0a3f99}
+    .stat-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+    .stat-item{background:#0b5bd3;color:#fff;border-radius:16px;padding:16px;min-height:94px;display:flex;flex-direction:column;justify-content:center}
+    .stat-item small{opacity:.9}
+
+    /* Sections */
+    section{padding:38px 0}
+    .section-title{font-size:26px;margin:0 0 14px}
+    .lead{color:var(--muted)}
+
+    /* Grid cards */
+    .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+    .feat{padding:18px}
+    .feat h4{margin:0 0 8px}
+    .badge{display:inline-block;background:#ecfccb;color:#166534;font-weight:700;border:1px solid #bbf7d0;border-radius:999px;padding:6px 10px;font-size:12px;letter-spacing:.25px}
+
+    /* Timeline */
+    .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:12px}
+    .step{background:#fff;border:1px solid #e5e7eb;border-radius:14px;padding:16px}
+    .step-num{width:32px;height:32px;border-radius:999px;background:var(--brand);color:#fff;font-weight:800;display:grid;place-items:center;margin-bottom:10px}
+
+    /* Doc list */
+    .docs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+    .doc{background:#fff;border:1px dashed #cbd5e1;border-radius:14px;padding:14px}
+
+    /* FAQ */
+    details{background:#fff;border:1px solid #e5e7eb;border-radius:14px;padding:14px}
+    details+details{margin-top:10px}
+    summary{cursor:pointer;font-weight:700}
+
+    /* Footer */
+    footer{background:#0b5bd3;color:#eaf2ff;padding:28px 0;margin-top:26px}
+    .footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:16px}
+    .foot a{color:#fff}
+
+    /* Utilities */
+    .note{background:#fff7ed;border:1px solid #fed7aa;color:#7c2d12;padding:12px;border-radius:12px}
+    .ok{color:var(--ok);font-weight:700}
+
+    /* Responsive */
+    @media (max-width: 990px){
+      .hero{grid-template-columns:1fr}
+      .highlight{grid-template-columns:1fr 1fr}
+      .stat-list{grid-template-columns:1fr 1fr}
+      .steps{grid-template-columns:1fr 1fr}
+      .grid{grid-template-columns:1fr 1fr}
+      .footer-grid{grid-template-columns:1fr 1fr}
+    }
+    @media (max-width: 640px){
+      .nav{flex-wrap:wrap;gap:8px}
+      .hero h2{font-size:28px}
+      .highlight{grid-template-columns:1fr}
+      .stat-list{grid-template-columns:1fr}
+      .steps{grid-template-columns:1fr}
+      .grid{grid-template-columns:1fr}
+      .docs{grid-template-columns:1fr}
+      .footer-grid{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <!-- Topbar -->
+  <div class="topbar">
+    <div class="container">
+      <div><b>सूचना:</b> यह कार्यक्रम 1–14 वर्ष की बालिकाओं के लिए है। 18+ पर पात्रता अनुसार लाभ प्रदान किया जाएगा।</div>
+      <div><a href="#faqs" style="color:#fff;text-decoration:underline">प्रश्नोत्तर</a></div>
+    </div>
+  </div>
+
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="brand-logo">NI</div>
+        <div>
+          <h1>New Sampurn India</h1>
+          <div style="opacity:.9">Kanyadan Yojna</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">योजना</a>
+        <a href="#eligibility">पात्रता</a>
+        <a href="#docs">आवश्यक दस्तावेज</a>
+        <a href="#how">कैसे काम करती है</a>
+        <a href="#faqs">FAQ</a>
+        <a class="btn" href="#apply">Apply Now</a>
+      </nav>
+    </div>
+
+    <div class="container hero">
+      <div class="left card">
+        <span class="eyebrow">नई पहल • बेटियों के लिए</span>
+        <h2>New Sampurn India Kanyadan Yojna</h2>
+        <p>बेटी की भविष्य सुरक्षा के लिए विशेष योजना — <b>1 से 14 वर्ष</b> की बालिकाओं के लिए पंजीकरण।
+          बालिका के <b>18 वर्ष+</b> होने पर, सत्यापन उपरांत <b>₹20,000–₹25,000</b> का लाभ प्रदान किया जाएगा। (नियम व शर्तें लागू)</p>
+        <div class="highlight">
+          <div class="pill"><small>नामांकन शुल्क</small><b>₹200 (एक बार)</b></div>
+          <div class="pill"><small>लाभ आयु</small><b>18 वर्ष+</b></div>
+          <div class="pill"><small>लाभ राशि</small><b>₹20,000–₹25,000*</b></div>
+        </div>
+        <div class="cta">
+          <a class="btn-primary" href="#apply">तुरंत आवेदन करें</a>
+          <a class="btn-ghost" href="#guidelines">दिशानिर्देश (PDF)</a>
+        </div>
+        <p class="note" style="margin-top:12px">* अंतिम राशि पात्रता, दस्तावेज़ सत्यापन और कार्यक्रम नियमों के अनुसार निर्धारित होगी।</p>
+      </div>
+      <div class="right">
+        <div class="card stat">
+          <h3>योजना की मुख्य बातें</h3>
+          <div class="stat-list">
+            <div class="stat-item"><b>1–14 वर्ष</b><small>केवल बालिकाओं हेतु</small></div>
+            <div class="stat-item"><b>सरल प्रक्रिया</b><small>ऑनलाइन पंजीकरण</small></div>
+            <div class="stat-item"><b>KYC &amp; सत्यापन</b><small>आवश्यक दस्तावेज</small></div>
+            <div class="stat-item"><b>प्रतिबद्धता</b><small>बेटियों के भविष्य के लिए</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="about">
+      <h3 class="section-title">योजना का उद्देश्य</h3>
+      <p class="lead">समाज में बालिकाओं के शिक्षा/विवाह हेतु आर्थिक सहयोग। कम लागत पर भविष्य में सहायता उपलब्ध करवाना ताकि 18 वर्ष की आयु पर परिवार को एकमुश्त राशि प्राप्त हो सके।</p>
+      <div class="grid">
+        <div class="card feat">
+          <span class="badge">कम लागत • बड़ा लाभ</span>
+          <h4>एकमुश्त सहायता</h4>
+          <p>पात्र बालिका के 18 वर्ष पूर्ण करने पर दस्तावेज़ सत्यापन के बाद ₹20,000–₹25,000 का लाभ।</p>
+        </div>
+        <div class="card feat">
+          <span class="badge">सहज प्रक्रिया</span>
+          <h4>ऑनलाइन पंजीकरण</h4>
+          <p>अभिभावक आधारभूत विवरण व दस्तावेज़ अपलोड कर आसानी से नामांकन कर सकते हैं।</p>
+        </div>
+        <div class="card feat">
+          <span class="badge">पारदर्शिता</span>
+          <h4>स्थिति ट्रैकिंग</h4>
+          <p>आवेदन की स्थिति, दस्तावेज़ सत्यापन और स्वीकृति अपडेट ऑनलाइन देखें।</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="eligibility">
+      <h3 class="section-title">पात्रता मानदंड</h3>
+      <ul class="lead">
+        <li>भारत निवासी बालिका, आयु <b>1 से 14 वर्ष</b> (नामांकन के समय)।</li>
+        <li>केवल <b>बालिकाएँ</b> — प्रत्येक परिवार एक से अधिक बालिकाओं का नामांकन कर सकता है।</li>
+        <li>अभिभावक/संरक्षक की पहचान व बैंक खाता अनिवार्य।</li>
+        <li>नामांकन शुल्क <b>₹200 (एक बार)</b> — भुगतान का प्रमाण सुरक्षित रखें।</li>
+      </ul>
+      <p class="note" style="margin-top:10px">महत्वपूर्ण: यह एक निजी सामाजिक पहल है; किसी सरकारी विभाग द्वारा संचालित नहीं है। कृपया आवेदन से पहले दिशानिर्देश अवश्य पढ़ें।</p>
+    </section>
+
+    <section id="how">
+      <h3 class="section-title">प्रक्रिया — कैसे काम करती है</h3>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">1</div>
+          <b>पंजीकरण</b>
+          <p>अभिभावक/संरक्षक पोर्टल पर बालिका का नामांकन करें।</p>
+          <p><a href="#apply">Registration Link</a></p>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <b>दस्तावेज़ अपलोड</b>
+          <p>आवश्यक दस्तावेज़ (जैसे जन्म प्रमाणपत्र, आधार, बैंक) अपलोड करें।</p>
+          <p><a href="#docs">दस्तावेज़ सूची देखें</a></p>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <b>नामांकन शुल्क</b>
+          <p>₹200 का एकबारगी भुगतान करें और रसीद सुरक्षित रखें।</p>
+          <p><a href="#guidelines">भुगतान निर्देश</a></p>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <b>मॅच्योरिटी पर लाभ</b>
+          <p>बालिका के 18+ होने पर सत्यापन के बाद ₹20,000–₹25,000 का लाभ प्रदान।</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="docs">
+      <h3 class="section-title">आवश्यक दस्तावेज़</h3>
+      <div class="docs">
+        <div class="doc"><b>जन्म प्रमाणपत्र</b><br/><small>आयु प्रमाण हेतु अनिवार्य</small></div>
+        <div class="doc"><b>बालिका का आधार</b><br/><small>या कोई वैध पहचान</small></div>
+        <div class="doc"><b>अभिभावक का आधार/पहचान</b><br/><small>संरक्षक सत्यापन</small></div>
+        <div class="doc"><b>बैंक पासबुक/कैंसल्ड चेक</b><br/><small>खाते का IFSC सहित</small></div>
+        <div class="doc"><b>पता प्रमाण</b><br/><small>आधार/राशन/बिजली बिल</small></div>
+        <div class="doc"><b>पासपोर्ट साइज फोटो</b><br/><small>हाल का रंगीन फोटो</small></div>
+        <div class="doc"><b>आय प्रमाणपत्र (यदि उपलब्ध)</b><br/><small>स्थानीय प्राधिकरण द्वारा</small></div>
+        <div class="doc"><b>सहमति एवं घोषणापत्र</b><br/><small>अभिभावक का हस्ताक्षर</small></div>
+      </div>
+      <p style="margin-top:10px">पूरा दिशानिर्देश पढ़ें: <a id="guidelines" href="#" target="_blank" rel="noopener">Guidelines PDF</a> • आवेदन सहमति पत्र: <a href="#" target="_blank" rel="noopener">Consent Form</a></p>
+    </section>
+
+    <section id="apply">
+      <h3 class="section-title">ऑनलाइन आवेदन / Links</h3>
+      <div class="grid">
+        <div class="card feat">
+          <h4>Apply Now</h4>
+          <p>नई एंट्री के लिए रजिस्ट्रेशन फॉर्म भरें।</p>
+          <p><a class="btn-ghost" href="#" target="_blank" rel="noopener">Registration Form</a></p>
+        </div>
+        <div class="card feat">
+          <h4>भुगतान निर्देश</h4>
+          <p>₹200 नामांकन शुल्क जमा करने के विकल्प व प्रक्रियाएं।</p>
+          <p><a class="btn-ghost" href="#" target="_blank" rel="noopener">Payment Options</a></p>
+        </div>
+        <div class="card feat">
+          <h4>स्थिति देखें</h4>
+          <p>आवेदन/सत्यापन/स्वीकृति की स्थिति ट्रैक करें।</p>
+          <p><a class="btn-ghost" href="#" target="_blank" rel="noopener">Track Status</a></p>
+        </div>
+      </div>
+      <p class="note" style="margin-top:12px">लाभ राशि कार्यक्रम नियमों, दस्तावेज़ों की प्रामाणिकता और उपलब्ध फंड पर निर्भर है।</p>
+    </section>
+
+    <section id="faqs">
+      <h3 class="section-title">अक्सर पूछे जाने वाले प्रश्न (FAQ)</h3>
+      <details>
+        <summary>क्या यह सरकारी योजना है?</summary>
+        <p>नहीं, यह New Sampurn India द्वारा संचालित एक सामाजिक पहल है। कृपया किसी भ्रम से बचने हेतु आधिकारिक दिशानिर्देश पढ़ें।</p>
+      </details>
+      <details>
+        <summary>कौन आवेदन कर सकता/सकती है?</summary>
+        <p>1–14 वर्ष की बालिका के अभिभावक/संरक्षक आवेदन कर सकते हैं।</p>
+      </details>
+      <details>
+        <summary>नामांकन शुल्क कितना है?</summary>
+        <p>₹200 (एकबारगी)। भुगतान की रसीद सुरक्षित रखें।</p>
+      </details>
+      <details>
+        <summary>लाभ कब मिलेगा?</summary>
+        <p>बालिका के 18 वर्ष पूर्ण होने के बाद और दस्तावेज़ सत्यापन सफल होने पर, नियमों के अनुसार ₹20,000–₹25,000।</p>
+      </details>
+      <details>
+        <summary>क्या दस्तावेज़ अनिवार्य हैं?</summary>
+        <p>हाँ — जन्म प्रमाणपत्र, पहचान, पता, बैंक विवरण, फोटो और अभिभावक की सहमति आवश्यक है।</p>
+      </details>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-grid foot">
+      <div>
+        <b>New Sampurn India — Kanyadan Yojna</b>
+        <p>बेटियों के उज्ज्वल भविष्य के लिए समर्पित पहल। किसी भी सहायता हेतु नीचे दिये संपर्कों का उपयोग करें।</p>
+      </div>
+      <div>
+        <b>त्वरित लिंक</b>
+        <ul>
+          <li><a href="#about">योजना विवरण</a></li>
+          <li><a href="#eligibility">पात्रता</a></li>
+          <li><a href="#docs">दस्तावेज़</a></li>
+          <li><a href="#apply">Apply</a></li>
+        </ul>
+      </div>
+      <div>
+        <b>सहायता</b>
+        <ul>
+          <li><a href="#" target="_blank">Helpline</a></li>
+          <li><a href="#" target="_blank">Email Support</a></li>
+          <li><a href="#" target="_blank">Report Issue</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container" style="padding:12px 16px 0;color:#cfe1ff;font-size:13px">© <span id="yr"></span> New Sampurn India. सर्वाधिकार सुरक्षित।</div>
+  </footer>
+
+  <script>
+    document.getElementById('yr').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
